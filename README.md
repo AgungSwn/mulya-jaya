@@ -7,7 +7,7 @@ Isinya hanya "kulit" aplikasi: halaman yang membuka aplikasi asli di layar penuh
 Semua data tetap di server aplikasi asli.
 
 ## Isi
-- `index.html`: membuka aplikasi Mulya Jaya layar penuh
+- `index.html`: langsung membuka aplikasi Mulya Jaya (https://mulya-jaya.vercel.app)
 - `manifest.json`: nama, warna, dan ikon aplikasi
 - `sw.js`: service worker supaya bisa dipasang ("Tambahkan ke layar utama")
 - `icons/`: 7 ikon PNG (72, 96, 128, 144, 152, 192, 512 px)
